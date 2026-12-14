@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "hedy": {
+      "url": "https://api.hedy.bot/mcp"
+    }
+  }
+}
