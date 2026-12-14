@@ -1,0 +1,32 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "hedy",
+  "displayName": "Hedy",
+  "version": "1.0.0",
+  "description": "Connect to Hedy AI's remote MCP server to access meeting transcripts, summaries, highlights, action items, topics, session contexts, planned sessions, and custom vocabulary.",
+  "author": {
+    "name": "Hedy AI",
+    "url": "https://www.hedy.ai"
+  },
+  "homepage": "https://www.hedy.ai/help/connect-hedy-with-ai-assistants-using-mcp/",
+  "repository": "https://github.com/bmfarr/hedy-plugin",
+  "category": [
+    "Productivity"
+  ],
+  "keywords": [
+    "hedy",
+    "meetings",
+    "transcripts",
+    "notes",
+    "summaries",
+    "highlights",
+    "todos",
+    "mcp"
+  ],
+  "mcpServers": "./mcp_config.json",
+  "suggestedPrompts": [
+    "Show me my most recent Hedy sessions and pending action items",
+    "Prepare a Hedy session context from my last three meetings on this topic",
+    "Review today's meeting transcript, highlights, and to-dos"
+  ]
+}
